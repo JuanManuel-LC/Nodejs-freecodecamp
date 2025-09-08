@@ -1,0 +1,11 @@
+{
+	"name": "fcc-learn-npm-package-json",
+	"author": "Juan Manuel Lame",
+	"dependencies": {
+		"express": "^4.21.2"
+	},
+	"main": "server.js",
+	"scripts": {
+		"start": "node server.js"
+	}
+}
